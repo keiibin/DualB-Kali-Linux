@@ -1,0 +1,25 @@
+name: Restore DualB 0.7.0
+on:
+  push:
+    branches: [dualb-import]
+    paths: ['.github/workflows/restore.yml']
+permissions:
+  contents: write
+jobs:
+  restore:
+    if: github.repository == 'keiibin/DualB' && github.actor == 'keiibin'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify the bundle and publish the two original refs
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo 'a0200e2292a932a4e5e11a28da202c61091218436550bfc5b558b6330a24868d  DualB-0.7.0.gitbundle' | sha256sum -c -
+          git bundle verify DualB-0.7.0.gitbundle
+          git fetch --no-tags ./DualB-0.7.0.gitbundle refs/heads/main:refs/heads/main refs/tags/v0.7.0:refs/tags/v0.7.0
+          test "$(git rev-parse refs/heads/main)" = 1e47c69a1b0e34999ec9581d719c96c325c3b021
+          test "$(git rev-parse refs/tags/v0.7.0)" = 657f6b83176f93354f1663c289c51ce7af000e60
+          test -z "$(git ls-remote origin refs/heads/main refs/tags/v0.7.0)"
+          git push --atomic origin refs/heads/main refs/tags/v0.7.0
