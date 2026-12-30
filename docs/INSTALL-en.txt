@@ -1,0 +1,39 @@
+DualB 0.7.0: Kali Linux next to macOS
+=====================================
+
+EXPERIMENTAL. Make a full backup before you start:
+the installation resizes your Mac's disk.
+
+WHAT YOU NEED
+- A 13-inch MacBook Air with M5. Other Macs are refused for now.
+- macOS 27.2 or later and an administrator account.
+- About 80 GB free (macOS keeps at least 38 GB of it).
+- Internet access and the charger plugged in.
+- Recommended: a USB Ethernet adapter, in case Wi-Fi doesn't work
+  the first time Kali starts.
+
+INSTALL DUALB
+1. Open the file you downloaded.
+   .pkg file: follow the steps. If macOS blocks it, go to
+   System Settings > Privacy & Security > "Open Anyway".
+   Only do this if the file really comes from the publisher of DualB.
+   .dmg file: drag DualB-Installer to Applications.
+2. Open DualB-Installer.
+
+INSTALL KALI
+1. Choose Kali Minimal, XFCE or GNOME.
+2. Choose how much space Kali gets, then review the plan.
+3. Confirm with your Mac's password and keep it plugged in.
+4. When it's done, shut down. Press and hold the power button to start
+   the Mac, choose the new system and follow "Finish Installation".
+5. The first time Kali starts, you create your account.
+
+GO BACK TO MACOS
+Shut down, press and hold the power button, then choose Macintosh HD.
+
+GOOD TO KNOW
+- Kali's tools aren't preinstalled, to keep the download small:
+  sudo apt install kali-linux-default
+- DualB is an independent project, not affiliated with OffSec, Apple
+  or Aurora. KALI LINUX (TM) is a trademark of OffSec.
+- Licenses and credits: CREDITS.md

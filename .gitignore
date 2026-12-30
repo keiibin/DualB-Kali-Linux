@@ -1,0 +1,29 @@
+.DS_Store
+__pycache__/
+.build/
+*.log
+Installateur/modules/
+# Images, builds and signed deliveries are release files, never source.
+*.img
+*.zip
+!Installateur/Tests/**/*.zip
+*.pkg
+*.dmg
+*.tar.gz
+Livraison-*/
+Livrable-*/
+Sortie-*/
+Public-*/
+Recovery-DualB*/
+Bureaux/*
+!Bureaux/outils/
+Beta3-Finalisee/*
+!Beta3-Finalisee/outils/
+!Beta3-Finalisee/reference-revisions.json
+Natif27/
+# Owner-local data and keys.
+*.p8
+*.p12
+*.key
+!Installateur/Recovery/Tests/Fixtures/**/*.key
+lsm2-param-fill.bin
