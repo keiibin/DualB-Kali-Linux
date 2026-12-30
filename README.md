@@ -1,120 +1,64 @@
 ![DualB: Kali Linux next to macOS](banner.png)
 
-# DualB
-
-**Install Kali Linux next to macOS on a MacBook Air M5. Pick your Kali, review the plan, install.**
-
-### [⬇ Download DualB 0.7.0 (.pkg, 3.9 GB)](https://sourceforge.net/projects/dualb/files/0.7.0/DualB-0.7.0.pkg/download)
-
-One file with all three editions inside. [All files and checksums](https://sourceforge.net/projects/dualb/files/0.7.0/) · [English](#english) · [Français](#français)
-
 > [!CAUTION]
-> **Experimental and unofficial.** DualB resizes your Mac's disk and changes its startup settings. **Make a full backup first.** You use it at your own risk.
+> **Experimental and unofficial. A full backup is mandatory.** DualB resizes your disk and changes startup settings. The packages are not signed by Apple. Proceed at your own risk.
+>
+> **Expérimental et non officiel. Sauvegarde complète obligatoire.** DualB redimensionne le disque et modifie les réglages de démarrage. Les paquets ne sont pas signés par Apple. Vous procédez à vos propres risques.
 
-## What's new in 0.7.0
+# DualB 0.7.2 · Testing
 
-DualB now has an English interface, new artwork and a rebuilt Recovery assistant. One installer includes all three editions. Choose the one you want before allocating disk space.
+**13-inch MacBook Air M5 only · MacBook Air 13" M5 uniquement**  
+Install Kali Linux alongside macOS. Choose one edition.  
+Installez Kali Linux à côté de macOS. Choisissez une seule édition.
 
-## Choose your Kali
+## Choose your Kali / Choisissez votre édition
 
-| Kali Minimal | Kali XFCE | Kali GNOME |
+| [Kali Minimal](editions/Kali-Minimal.md) | [Kali XFCE](editions/Kali-XFCE.md) | [Kali GNOME](editions/Kali-GNOME.md) |
 |---|---|---|
-| ![Text console](Apercu-kali-minimal.png) | ![XFCE desktop](Apercu-kali-xfce.png) | ![GNOME desktop](Apercu-kali-gnome.png) |
-| Console only. The lightest. | Classic, light desktop. Kali's default. | Modern desktop with an overview and a dock. |
+| [![Kali Minimal](Apercu-kali-minimal.png)](editions/Kali-Minimal.md) | [![Kali XFCE](Apercu-kali-xfce.png)](editions/Kali-XFCE.md) | [![Kali GNOME](Apercu-kali-gnome.png)](editions/Kali-GNOME.md) |
+| Console only, no graphical desktop. The lightest edition. | Classic, light desktop. Kali’s default. | Modern desktop with an overview and a dock. |
+| Console seule, sans bureau graphique. | Bureau léger par défaut de Kali. | Bureau avec vue d’ensemble et dock. |
+| **[Choose / Choisir Minimal →](editions/Kali-Minimal.md)** | **[Choose / Choisir XFCE →](editions/Kali-XFCE.md)** | **[Choose / Choisir GNOME →](editions/Kali-GNOME.md)** |
 
-<sub>The XFCE and GNOME pictures are screenshots of the images inside DualB. The Minimal picture is an illustration.</sub>
+<sub>Minimal is an illustration. XFCE and GNOME are screenshots. / Minimal est une illustration. XFCE et GNOME sont des captures d’écran.</sub>
+
+[English](#english) · [Français](#français) · [Release / Préversion](https://github.com/keiibin/DualB/releases/tag/v0.7.2)
 
 ## English
 
-### What you need
+### Install DualB 0.7.2
 
-- A **13-inch MacBook Air with M5**. DualB refuses other Macs for now.
-- macOS 27.2 or later and an administrator account.
-- About 80 GB free after the download. macOS keeps at least 38 GB of it.
-- Internet access and the charger plugged in. A USB Ethernet adapter helps if Wi-Fi doesn't work the first time.
+You need macOS 27.2 or later, an administrator account, about 80 GB free, Internet access and the charger plugged in.
 
-### Install
+1. Make a full backup. Open the [Minimal](editions/Kali-Minimal.md), [XFCE](editions/Kali-XFCE.md) or [GNOME](editions/Kali-GNOME.md) page and download its package.
+2. Run the SHA-256 command on that page in your download folder. If the hash differs, do not install the package.
+3. Open the verified package, then **DualB-Installer**. Choose how much space to allocate to Kali and review the plan before confirming.
+4. When the installer finishes, shut down. Hold the power button, select the new system and follow **Finish Installation**. Create your account when Kali starts.
 
-1. Download `DualB-0.7.0.pkg` and open it. The package isn't signed by Apple yet: if macOS blocks it, go to **System Settings > Privacy & Security > Open Anyway**. Do this only for the file you downloaded from the link above.
-2. Open **DualB-Installer** and choose Minimal, XFCE or GNOME.
-3. Choose how much space Kali gets and review the plan. Nothing changes until you confirm.
-4. When it's done, shut down. Press and hold the power button to start the Mac, choose the new system and follow **Finish Installation**.
-5. Kali starts and lets you create your account.
-
-**Back to macOS:** shut down, press and hold the power button, then choose Macintosh HD.
-
-Kali's tools aren't preinstalled: `sudo apt install kali-linux-default`
-
-### Check your download
-
-```sh
-shasum -a 256 DualB-0.7.0.pkg
-```
-
-It must print `50a02ac6d1185274c91f3894bd6f9d51e4c0d0e494ef03cf885cbecdcae856e9`.
-
-### Status
-
-The maintainer validated audio and webcam support in DualB 0.7.0 on a 13-inch MacBook Air M5. No other Mac models were tested.
-
-| Item | Status |
-|---|---|
-| DualB 0.6.0 on one MacBook Air M5: installation and sound | Working, reported by the maintainer |
-| DualB 0.7.0: new artwork, English app, rebuilt Recovery assistant | Built and tested by software; full installation not confirmed yet |
-| Uninstall, Wi-Fi, Bluetooth, sleep, updates | Not confirmed yet |
-| Other Mac models | Not supported |
-
-Found a problem? [Open an issue](https://github.com/keiibin/DualB/issues) with your macOS version and the step where it stopped. Never post passwords, recovery keys or serial numbers.
+To return to macOS, shut down, hold the power button and choose **Macintosh HD**.
 
 ## Français
 
-### [⬇ Télécharger DualB 0.7.0 (.pkg, 3,9 Go)](https://sourceforge.net/projects/dualb/files/0.7.0/DualB-0.7.0.pkg/download)
+### Installer DualB 0.7.2
 
-**Expérimental et non officiel. Une sauvegarde complète est obligatoire.** DualB redimensionne le disque et modifie les réglages de démarrage. Le paquet n’est pas signé par Apple.
+Prévoyez macOS 27.2 ou plus récent, un compte administrateur, environ 80 Go libres, une connexion Internet et le chargeur branché.
 
-### Nouveautés de la version 0.7.0
+1. Faites une sauvegarde complète. Ouvrez la page [Minimal](editions/Kali-Minimal.md), [XFCE](editions/Kali-XFCE.md) ou [GNOME](editions/Kali-GNOME.md) et téléchargez son paquet.
+2. Dans le dossier du téléchargement, exécutez la commande SHA-256 indiquée sur cette page. Si l’empreinte diffère, ne lancez pas l’installation.
+3. Ouvrez le paquet vérifié puis **DualB-Installer**. Choisissez l’espace à attribuer à Kali et vérifiez le plan avant de confirmer.
+4. Une fois l’installation terminée, éteignez le Mac. Maintenez le bouton d’alimentation enfoncé, choisissez le nouveau système et suivez **Finish Installation**. Créez votre compte au démarrage de Kali.
 
-L’application passe à l’anglais, les visuels changent et l’assistant de récupération a été remanié. Le même paquet contient les trois éditions.
+Pour revenir à macOS, éteignez le Mac, maintenez le bouton d’alimentation enfoncé et choisissez **Macintosh HD**.
 
-- **Minimal** démarre en console, sans bureau graphique. C’est l’édition la plus légère.
-- **XFCE** propose le bureau classique et léger utilisé par défaut dans Kali.
-- **GNOME** propose une vue d’ensemble des fenêtres et un dock pour accéder aux applications.
+## Source code / Code source
 
-### Installation
+[DualB-0.7.2-source.gitbundle](https://github.com/keiibin/DualB/releases/download/v0.7.2/DualB-0.7.2-source.gitbundle) · [SHA256SUMS](https://github.com/keiibin/DualB/releases/download/v0.7.2/SHA256SUMS) · [Report a problem / Signaler un problème](https://github.com/keiibin/DualB/issues)
 
-- **Mac accepté :** MacBook Air 13" M5 uniquement, avec macOS 27.2 ou plus récent et environ 80 Go libres.
-- **Installation :** ouvrez le paquet, choisissez Minimal, XFCE ou GNOME, vérifiez le plan, puis confirmez. Si macOS bloque le fichier : **Réglages Système > Confidentialité et sécurité > Ouvrir quand même**.
-- **Fin de l'installation :** éteignez le Mac, rallumez-le en gardant le bouton d'alimentation appuyé, choisissez le nouveau système et suivez « Finish Installation ».
-- **Retour à macOS :** même geste, puis Macintosh HD.
-- **État :** la 0.6.0 a été installée sur un MacBook Air M5, avec le son. L'installation complète de la 0.7.0 n'est pas encore confirmée.
-
-Le mainteneur a validé le son et la webcam avec DualB 0.7.0 sur un MacBook Air 13″ M5. Aucun autre modèle de Mac n’a été testé.
-
-Étapes détaillées : [docs/INSTALL-fr.txt](INSTALL-fr.txt).
+<sub>Previous all-in-one package / Ancienne version complète — [DualB 0.7.0 · SourceForge](https://sourceforge.net/projects/dualb/files/0.7.0/DualB-0.7.0.pkg/download)</sub>
 
 ### Crédits et licences
 
 DualB s’appuie sur les installateurs d’Aurora Silicon, d’Asahi Linux et d’Omarchy pour macOS. Merci également aux équipes de Kali Linux et de Debian pour les logiciels distribués. Consultez les [crédits détaillés](CREDITS.md#français), la [licence du projet](LICENSE) et la [licence de l’installateur](Installer-LICENSE).
-
-Le [dépôt Git complet](DualB-0.7.0.gitbundle) contient les sources, les licences et l’historique. Pour l’ouvrir après téléchargement, utilisez la commande ci-dessous.
-
-## Source code
-
-Download the [complete Git bundle](DualB-0.7.0.gitbundle) and run the following command from your download folder to retrieve the source tree, history and release tag.
-
-```sh
-git clone -b main DualB-0.7.0.gitbundle DualB
-```
-
-| Folder | Content |
-|---|---|
-| `Installateur/` | macOS app, privileged helper, Recovery assistant and tests (Swift) |
-| `Bureaux/outils/` | Scripts that build the XFCE and GNOME images in Docker |
-| `Beta3-Finalisee/outils/` | Scripts that finish and check the Minimal image |
-| `aurora-scripts/` | Aurora packaging and signing scripts used by the build |
-| `construire-0.7.0.sh` | Builds the package |
-
-A build also needs the Kali base image, reference EFI files and a catalog signing key, which aren't in this repository.
 
 The Kali images contain packages from Kali, Debian and Aurora Silicon under their own licenses. Get their source with `apt source PACKAGE` (after enabling `deb-src`) or from [Kali](https://gitlab.com/kalilinux/packages), [Debian](https://sources.debian.org) and [Aurora Silicon](https://github.com/aurora-silicon). If you can't find the source of a package, open an issue.
 
