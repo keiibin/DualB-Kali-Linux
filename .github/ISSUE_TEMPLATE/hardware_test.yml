@@ -1,0 +1,44 @@
+name: Hardware test report / compatibility research
+description: Share a non-destructive inventory or approved hardware regression test.
+title: "[Hardware]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not bypass the model guard or install on an unsupported Mac. Begin with inventory; discuss a safe test plan with the maintainer first."
+  - type: input
+    id: model
+    attributes:
+      label: Mac model identifier, chip and macOS version (no serial number)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Report type
+      options:
+        - Non-destructive inventory / proposing a test
+        - Approved test on supported model
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DualB version, edition, Linux kernel and page size (if applicable)
+  - type: textarea
+    id: matrix
+    attributes:
+      label: Feature matrix
+      description: Record pass, fail or not tested for boot, GPU, audio, webcam, Wi-Fi, Bluetooth, suspend, external display, updates and recovery.
+    validations:
+      required: true
+  - type: textarea
+    id: methodology
+    attributes:
+      label: Test procedure, conditions and redacted logs
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety checks
+      options:
+        - label: This report contains no personal data or secrets.
+          required: true

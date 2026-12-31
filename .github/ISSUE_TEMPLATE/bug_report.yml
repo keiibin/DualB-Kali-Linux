@@ -1,0 +1,49 @@
+name: Bug report
+description: Report a reproducible DualB bug on the supported test model.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "DualB is experimental. Never post serial numbers, credentials, recovery keys, private signing keys or unredacted logs. Do not bypass model checks."
+  - type: input
+    id: dualb
+    attributes:
+      label: DualB version and edition
+      placeholder: "0.7.2 / XFCE"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Mac model identifier and chip (no serial number)
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: macOS version and Linux kernel
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (and redacted diagnostic output)
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Workaround tried and result
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety checks
+      options:
+        - label: I have removed personal data and all secrets.
+          required: true

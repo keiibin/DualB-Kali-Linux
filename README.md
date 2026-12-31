@@ -15,6 +15,27 @@
 Install Kali Linux alongside macOS. Choose one edition.  
 Installez Kali Linux à côté de macOS. Choisissez une seule édition.
 
+
+## Project documentation / Documentation du projet
+
+[Website EN](https://keiibin.github.io/DualB-Kali-Linux/) · [Site FR](https://keiibin.github.io/DualB-Kali-Linux/fr.html) · [Native boot video / Vidéo](https://youtu.be/thQWATNwq6M)
+
+| Documentation | Description |
+|---|---|
+| [Known issues / Bugs connus](KNOWN_ISSUES.md) | Eight reported issues, tested workarounds and fixes still open |
+| [Hardware / Compatibilité](HARDWARE.md) | Only the 13-inch M5 target is validated for native boot; other Macs are untested |
+| [Development & roadmap](ROADMAP.md) | Proposed 2027.1 milestone and release gates |
+| [Project history / Historique](HISTORY.md) | Documented earlier efforts, milestones and attribution |
+| [Technical architecture / Architecture](ARCHITECTURE.md) | ARM64 rootfs, Aurora platform components, native boot and build workflow |
+| [Benchmarks](BENCHMARKS.md) | Maintainer-reported glmark2 and GPU compute results |
+| [Contributing / Contribuer](CONTRIBUTING.md) | Developers and hardware testers welcome |
+| [Changelog](CHANGELOG.md) · [Release process](PUBLISHING.md) | Version history, source verification and publication |
+| [License and signing checklist](LICENSE_REVIEW.md) | Upstream notices, components and release trust checks |
+
+**Source for the three editions:** the [main source branch](https://github.com/keiibin/DualB-Kali-Linux/tree/main) contains shared installer and edition build scripts for Minimal, XFCE and GNOME; the [0.7.2 source bundle](https://github.com/keiibin/DualB-Kali-Linux/releases/download/v0.7.2/DualB-0.7.2-source.gitbundle) is available with [checksums](https://github.com/keiibin/DualB-Kali-Linux/releases/download/v0.7.2/SHA256SUMS). Verify and inspect the bundle's actual refs before importing it. The public source tree and release archive are not a guarantee that every private build input is available.
+
+**Contributors wanted:** help improve Apple Silicon compatibility, independently validate the three profiles, fix known issues, and improve release reproducibility. Never bypass the model guard on an untested Mac.
+
 ## Choose your Kali / Choisissez votre édition
 
 | [Kali Minimal](editions/Kali-Minimal.md) | [Kali XFCE](editions/Kali-XFCE.md) | [Kali GNOME](editions/Kali-GNOME.md) |
@@ -68,6 +89,6 @@ The Kali images contain packages from Kali, Debian and Aurora Silicon under thei
 
 ## Credits
 
-Thanks to the Kali Linux and Debian contributors for the software included in all three editions. DualB builds on [Aurora Silicon](https://github.com/aurora-silicon/aurora-installer), the Asahi Linux installer and the Omarchy macOS installer. See [CREDITS.md](CREDITS.md), [LICENSE](LICENSE) and [Installateur/LICENSE](Installer-LICENSE).
+Thanks to the Kali Linux and Debian contributors for the software included in all three editions. DualB builds on [Aurora Silicon](https://github.com/aurora-silicon/aurora-installer), the Asahi Linux installer and the Omarchy macOS installer. See [CREDITS.md](CREDITS.md), [LICENSE](LICENSE) and [Installer license](Installer-LICENSE).
 
 DualB is independent and is not affiliated with or endorsed by OffSec, Apple or Aurora Silicon. KALI LINUX ™ is a trademark of OffSec.

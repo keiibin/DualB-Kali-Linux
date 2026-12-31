@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: DualB contribution guide
+    url: https://github.com/keiibin/DualB-Kali-Linux/blob/dualb-import/CONTRIBUTING.md
+    about: Read the contribution and safe testing instructions before opening an issue.

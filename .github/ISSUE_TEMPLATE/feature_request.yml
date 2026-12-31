@@ -1,0 +1,20 @@
+name: Feature or contribution proposal
+description: Suggest a fix, feature, documentation or testing contribution.
+title: "[Proposal]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed change and safe validation plan
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: How you can contribute
