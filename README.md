@@ -1,5 +1,9 @@
 ![DualB: Kali Linux next to macOS](banner.png)
 
+[DualB installation guide and downloads](https://keiibin.github.io/DualB-Kali-Linux/) · [Guide et téléchargements en français](https://keiibin.github.io/DualB-Kali-Linux/fr.html)
+
+[▶ DualB on YouTube · Voir la vidéo (6 min 48 s)](https://www.youtube.com/watch?v=thQWATNwq6M)
+
 > [!CAUTION]
 > **Experimental and unofficial. A full backup is mandatory.** DualB resizes your disk and changes startup settings. The packages are not signed by Apple. Proceed at your own risk.
 >
@@ -22,7 +26,7 @@ Installez Kali Linux à côté de macOS. Choisissez une seule édition.
 
 <sub>Minimal is an illustration. XFCE and GNOME are screenshots. / Minimal est une illustration. XFCE et GNOME sont des captures d’écran.</sub>
 
-[English](#english) · [Français](#français) · [Release / Préversion](https://github.com/keiibin/DualB/releases/tag/v0.7.2)
+[English](#english) · [Français](#français) · [Release / Préversion](https://github.com/keiibin/DualB-Kali-Linux/releases/tag/v0.7.2)
 
 ## English
 
@@ -52,7 +56,7 @@ Pour revenir à macOS, éteignez le Mac, maintenez le bouton d’alimentation en
 
 ## Source code / Code source
 
-[DualB-0.7.2-source.gitbundle](https://github.com/keiibin/DualB/releases/download/v0.7.2/DualB-0.7.2-source.gitbundle) · [SHA256SUMS](https://github.com/keiibin/DualB/releases/download/v0.7.2/SHA256SUMS) · [Report a problem / Signaler un problème](https://github.com/keiibin/DualB/issues)
+[DualB-0.7.2-source.gitbundle](https://github.com/keiibin/DualB-Kali-Linux/releases/download/v0.7.2/DualB-0.7.2-source.gitbundle) · [SHA256SUMS](https://github.com/keiibin/DualB-Kali-Linux/releases/download/v0.7.2/SHA256SUMS) · [Report a problem / Signaler un problème](https://github.com/keiibin/DualB-Kali-Linux/issues)
 
 <sub>Previous all-in-one package / Ancienne version complète — [DualB 0.7.0 · SourceForge](https://sourceforge.net/projects/dualb/files/0.7.0/DualB-0.7.0.pkg/download)</sub>
 
